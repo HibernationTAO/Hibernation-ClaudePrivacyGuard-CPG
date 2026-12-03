@@ -1,4 +1,4 @@
-# eden-claude-privacy-guard
+# Hibernation-ClaudePrivacyGuard-CPG
 
 > Windows 环境下 Claude 固定公网 IPv4 白名单校验、本地残留只读盘点、独立 Brave/Edge 隐私环境配置与出口实时巡检开源工具箱 & Agent Skill。  
 > 由 **eden (`HibernationTAO`)** 维护，遵循 MIT 开源协议。
@@ -17,7 +17,7 @@
 ## 目录结构
 
 ```text
-eden-claude-privacy-guard/
+Hibernation-ClaudePrivacyGuard-CPG/
 ├── SKILL.md                          # Agent Skill 定义（支持 Codex / Antigravity）
 ├── README.md                         # 项目文档
 ├── LICENSE                           # MIT License

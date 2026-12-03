@@ -36,7 +36,7 @@ def main() -> None:
         ("Chrome 默认配置目录", local_app / "Google" / "Chrome" / "User Data"),
     ]
 
-    print("=== eden-claude-privacy-guard · 只读本地残留盘点 ===\n")
+    print("=== Hibernation-ClaudePrivacyGuard-CPG · 只读本地残留盘点 ===\n")
     found_any = False
 
     for label, path in candidates:

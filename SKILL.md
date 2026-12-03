@@ -1,10 +1,10 @@
 ---
-name: eden-claude-privacy-guard
+name: Hibernation-ClaudePrivacyGuard-CPG
 description: Windows Claude 固定公网 IPv4 白名单校验、本地残留只读盘点、独立 Brave/Edge 隐私环境与实时巡检技能。
 version: 1.0.0
 ---
 
-# eden-claude-privacy-guard Skill
+# Hibernation-ClaudePrivacyGuard-CPG Skill
 
 当用户需要在 Windows 上排查 Claude 本地残留、配置固定公网 IPv4 出口校验、创建无调试独立 Brave 隐私环境或执行 8 项放行/阻断验收时，严格按以下顺序执行：
 

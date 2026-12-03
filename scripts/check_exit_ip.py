@@ -38,7 +38,7 @@ def fetch_exit_ip(proxy: str | None, timeout: float = 6.0) -> str:
     if proxy:
         handlers.append(urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
     opener = urllib.request.build_opener(*handlers)
-    opener.addheaders = [("User-Agent", "eden-claude-privacy-guard/1.0")]
+    opener.addheaders = [("User-Agent", "Hibernation-ClaudePrivacyGuard-CPG/1.0")]
 
     last_err: Exception | None = None
     for url in ENDPOINTS:

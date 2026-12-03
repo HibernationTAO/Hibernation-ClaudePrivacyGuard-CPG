@@ -21,7 +21,7 @@ def main() -> None:
     args = parser.parse_args()
 
     allowlist = parse_public_ipv4_list(args.allow_ips)
-    print(f"=== eden-claude-privacy-guard 实时巡检（间隔 {args.interval}s，按 Ctrl+C 退出）===")
+    print(f"=== Hibernation-ClaudePrivacyGuard-CPG 实时巡检（间隔 {args.interval}s，按 Ctrl+C 退出）===")
     print(f"白名单: {sorted(allowlist)} | 代理: {args.proxy or '系统直连'}\n")
 
     try:
